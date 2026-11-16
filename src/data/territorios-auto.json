@@ -57,6 +57,25 @@
     }
   },
   {
+    "id": "caruaru_pe",
+    "label": "Caruaru — PE",
+    "arquivo": "caruaru_PE.md",
+    "latasAlvoM12": 120,
+    "precoMinimoSugerido": 100,
+    "precoMaximoSugerido": 140,
+    "data": {
+      "cidade": "Caruaru — PE",
+      "qtdObras": "~1.300 reformas/ano (estimativa)",
+      "qtdEdif": "~815 torres equivalentes (estimativa)",
+      "qtdCond": "~680 condomínios (estimativa)",
+      "qtdConst": "~50 construtoras/empreiteiras relevantes (hipótese)",
+      "qtdCltes": "~340 clientes abordáveis (estimativa)",
+      "latasAlvo": "120",
+      "score": "7.4",
+      "taxaConversao": "5"
+    }
+  },
+  {
     "id": "grande_florianopolis_sc",
     "label": "Grande Florianópolis — SC",
     "arquivo": "grande_florianopolis_SC.md",
