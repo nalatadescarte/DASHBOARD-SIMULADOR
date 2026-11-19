@@ -133,6 +133,25 @@
     }
   },
   {
+    "id": "maua_sp",
+    "label": "Mauá — SP",
+    "arquivo": "maua_SP.md",
+    "latasAlvoM12": 180,
+    "precoMinimoSugerido": 100,
+    "precoMaximoSugerido": 140,
+    "data": {
+      "cidade": "Mauá — SP",
+      "qtdObras": "~910 reformas/ano (estimativa)",
+      "qtdEdif": "~480 torres residenciais (estimativa)",
+      "qtdCond": "~400 condomínios verticais (estimativa)",
+      "qtdConst": "~45 construtoras/empreiteiras relevantes (hipótese)",
+      "qtdCltes": "~240 clientes comerciais abordáveis (estimativa)",
+      "latasAlvo": "180",
+      "score": "6.8",
+      "taxaConversao": "5"
+    }
+  },
+  {
     "id": "mogi_das_cruzes_sp",
     "label": "Mogi das Cruzes — SP",
     "arquivo": "mogi_das_cruzes_SP.md",
