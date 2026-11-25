@@ -76,6 +76,25 @@
     }
   },
   {
+    "id": "feira_de_santana_ba",
+    "label": "Feira de Santana — BA",
+    "arquivo": "feira_de_santana_BA.md",
+    "latasAlvoM12": 220,
+    "precoMinimoSugerido": 90,
+    "precoMaximoSugerido": 120,
+    "data": {
+      "cidade": "Feira de Santana — BA",
+      "qtdObras": "~1.050 reformas/ano (estimativa)",
+      "qtdEdif": "~750 torres equivalentes (estimativa)",
+      "qtdCond": "~470 condomínios verticais (estimativa)",
+      "qtdConst": "~65 construtoras/empreiteiras (hipótese)",
+      "qtdCltes": "~300 clientes abordáveis (estimativa)",
+      "latasAlvo": "220",
+      "score": "7.2",
+      "taxaConversao": "5"
+    }
+  },
+  {
     "id": "grande_florianopolis_sc",
     "label": "Grande Florianópolis — SC",
     "arquivo": "grande_florianopolis_SC.md",
