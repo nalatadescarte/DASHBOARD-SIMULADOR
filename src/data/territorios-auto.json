@@ -76,6 +76,25 @@
     }
   },
   {
+    "id": "curitiba_pr",
+    "label": "Curitiba — PR",
+    "arquivo": "curitiba_PR.md",
+    "latasAlvoM12": 450,
+    "precoMinimoSugerido": 110,
+    "precoMaximoSugerido": 150,
+    "data": {
+      "cidade": "Curitiba — PR",
+      "qtdObras": "~11.500 obras/ano (estimativa)",
+      "qtdEdif": "~5.100 torres (estimativa)",
+      "qtdCond": "~4.000 condomínios (estimativa)",
+      "qtdConst": "~180 construtoras/empreiteiras (estimativa)",
+      "qtdCltes": "~1.600 clientes abordáveis (estimativa)",
+      "latasAlvo": "450",
+      "score": "9.2",
+      "taxaConversao": "5"
+    }
+  },
+  {
     "id": "feira_de_santana_ba",
     "label": "Feira de Santana — BA",
     "arquivo": "feira_de_santana_BA.md",
